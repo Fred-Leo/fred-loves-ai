@@ -39,7 +39,7 @@ export default function ContactForm() {
     }
   }
 
-  return <form className="contact-form" aria-label="Contact Leo Helzberg" onSubmit={submit}>
+  return <form action="https://formsubmit.co/leo@fredlovesai.com" method="POST" className="contact-form" aria-label="Contact Leo Helzberg" onSubmit={submit}>
     <input type="hidden" name="_subject" value="Fred Loves AI website message" />
     <input type="hidden" name="_template" value="table" />
     <input type="text" name="_honey" hidden tabIndex={-1} autoComplete="off" />
